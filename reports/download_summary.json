@@ -1,0 +1,14 @@
+{
+  "generated_at_utc": "2026-12-03T21:08:20.536987+00:00",
+  "total_master_words": 4050,
+  "total_abdulla_recordings": 4050,
+  "successfully_downloaded": 447,
+  "already_downloaded": 3603,
+  "total_available_on_disk": 4050,
+  "failed": 0,
+  "pending": 0,
+  "missing_metadata": 2,
+  "duplicate_bengali_words": 0,
+  "total_dataset_size_bytes": 43788631867,
+  "total_dataset_size_gb": 40.7813
+}

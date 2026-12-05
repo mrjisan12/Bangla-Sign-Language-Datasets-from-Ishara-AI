@@ -1,0 +1,35 @@
+# Downloaded video datasets (40+ GB)
+Abdulla_Sign_Language_Dataset/
+*_Sign_Language_Dataset/
+*.mp4
+*.MP4
+*.part
+
+# Temporary download state, locks, and logs
+data/.parts/
+data/.downloader.lock
+data/*.json
+data/*.csv
+reports/downloader.log
+*.log
+
+# Generated CSV download reports (regenerated on each run)
+reports/download_report.csv
+reports/failed_downloads.csv
+
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+.env
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
